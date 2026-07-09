@@ -1,0 +1,7 @@
+Las metodologías ágiles permiten organizar el trabajo en comunidad de manera flexible y priorizada, asegurando que las 
+tareas más importantes se atiendan primero. El uso de un backlog facilita la trazabilidad y la transparencia en los
+ procesos de participación ciudadana. La automatización con herramientas como n8n ayuda a reducir tareas repetitivas
+ y a mantener un flujo constante de información. Telegram, como canal de coordinación, fortalece la comunicación 
+comunitaria y permite convocar de forma rápida y efectiva. En conjunto, estas prácticas mejoran la calidad mínima
+ de las entregas, promueven la colaboración y generan confianza en los procesos colectivos. Así, la comunidad puede 
+avanzar con iteraciones claras y resultados verificables.

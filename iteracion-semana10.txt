@@ -1,0 +1,11 @@
+Tareas a realizar primero:
+- Recibir alerta en Telegram para revisar un nuevo reporte.
+- Registrar una incidencia para dejar evidencia del caso.
+
+Razón:
+Son las más importantes porque garantizan trazabilidad y activación comunitaria inmediata.
+
+Definición de terminado:
+- Funciona correctamente.
+- Fue probado en un flujo básico.
+- Quedó registrado en GitHub con commit.
